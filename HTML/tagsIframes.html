@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IFrame</title>
+</head>
+<body>
+        <h1>IFrame</h1>
+        <h2>Os IFrames podem ser usados para impotar outros arquivos HTML para serem exibidos no seu próprio arquivo HTML.</h2>
+        
+        <p>
+            A tag utilizada para essa função é 'Iframe' que combinado com os modificadores 'src', 'width', 'height' e 'title' para configuração podem ser combinados para importar um arquivo para ser apresentado dentro do seu proprio arquivo.<br> 
+            
+            <h3>Exemplo</h3><br>
+            <iframe style="border: none;" src="https://www.megacurioso.com.br/" width="50%" height="500" title="Meu primeiro IFrame"> Frame</iframe><br>
+
+            <iframe style="border: none;" src="tagsImagem.html" width="50%" height="500" title="Meu Arquivo HTML de imagens"> Outro Frame</iframe><!--O modificador Style é um modificador de CSS-->
+
+            <h3>Como abrir um link dentro do IFrame e não em uma nova guia</h3>
+
+            Podemos utilizar o modificador 'name' no IFrame para especificar um nome próprio para o Frame e indicar para o link para ele abrir o conteúdo do link no Frame atravéz do modificador 'target' da Tag do Link.<br>
+            
+            <h4>Exemplo</h4>  
+
+            <iframe style="border: none;" name="FrameDeSite" width="50%" height="500" title=""></iframe><br><!--Frame que vai ser utilizado para abrir o link-->
+
+            <a href="tagsListas.html" target="FrameDeSite">Link para Tags de Listas</a><br> <!--Esse link será executado dentro do Frame-->
+
+            <a href="tagsFormatacao.html" target="FrameDeSite">Link para Tags de Formatação</a><br>
+
+        </p><br>
+
+        <br><br><br>
+            <iframe style="border: none;" src="https://www.google.com.br/maps/place/7%C2%B011'35.0%22S+35%C2%B053'56.8%22W/@-7.1930387,-35.9016889,17z/data=!3m1!4b1!4m4!3m3!8m2!3d-7.193044!4d-35.899114?entry=ttu" width="50%" height="500" title="localizaçãos"> Iframe</iframe>
+
+        <hr>
+        <a href="index.html">Link de retorno</a>
+</body>
+</html>

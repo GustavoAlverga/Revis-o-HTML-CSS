@@ -1,0 +1,29 @@
+*{
+    padding: 10px;
+}
+
+body{
+    background-color: rgba(149, 198, 238, 0.87);
+}
+/*Os seletores podem ser agrupados para minimizar a repetição de código exemplo
+classe p, h1, h2{color: red;} assim todas a classes p, h1 e h2 terão essas regras
+*/
+p{
+    color: rgb(37, 37, 37);
+}
+
+.center{
+    text-align: center;
+}
+
+.textoMarrom{
+    color: brown;
+    font-size: 20px;
+}
+
+#textoBase{
+    color: rgb(8, 80, 17);
+    font-size: 20px;
+    font-style: oblique;
+    text-shadow: 5px;
+}

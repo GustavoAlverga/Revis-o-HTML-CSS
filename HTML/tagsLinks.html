@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links</title>
+</head>
+<body>
+    <h1> Links em HTML</h1>
+    <h4>A tag usada para referenciar links é 'a' com o modificador 'href'</h4> 
+
+    <p> 
+        Exemplo de link usando essa estrutura:
+        <a href="https://www.youtube.com/"> Link para o YouTube</a> <br><br>
+
+        <b>Para abrir o link em uma outra guia para não sobrescrever a guia do seu site, 
+            usa-se o modificador target="_blank"</b> <br><br>
+
+        Exemplo de link do youtube criando uma nova guia para seguir o link:<br>
+            <a href="https://www.youtube.com/" target="_blank"> Link para uma nova guia</a><br><br>
+
+        <b> Esses links são chamados de links absolutos pois fazem referência a outros sites</b>
+    </p>
+
+
+    <p>
+        Os próximos exemplos são referentes a links não absolutos, pois referência um site 
+        que pode ser encontrado pelo caminho dos arquivos do computador e não necessariamente 
+        por uma URL. <br><br>
+
+        <b>Exemplo para arquivos</b><br>
+        <a href="site2.html" target="_blank">Site 2</a> <br><br>
+
+        <b>Exemplo para link dentro de outro documento</b><br>
+        <a href="DocExemplo/siteDocExemple.html" target="_blank">Link dentro do Doc</a>
+        
+        <!--Caminhos relativos sempre levam em consideração o
+            caminho partindo do arquivo que está aberto no momento.
+                Logo se um caminho tem que voltar e sair de uma pasta para
+            seguir o link e necessário utilizar a estrutura ../ para sair do
+        diretório que está abreto o arquivo.
+        Logo para sair de DocExemplo para o arquivo index.html o link é:
+        <a href="../index.html" target"Blank"> </a>-->
+    </p><br>
+    <hr>
+    <a href="index.html">Link de retorno</a>
+</body>
+</html>

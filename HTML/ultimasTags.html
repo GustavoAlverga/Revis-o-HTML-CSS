@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Div / Semantica</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            margin: 0cm;
+        }
+        .topo{
+            text-align: center;
+            background-color: aqua;
+            padding: 20px;
+        }
+
+        .menu{
+            text-align: center;
+            background-color:blueviolet;
+            padding: 20px;
+        }
+
+        .coluna1{
+            float: left;
+            width: 49%;
+            text-align:center;
+            text-indent: 15%;
+            background-color: beige;
+            
+        }
+
+        .coluna2{
+            float: right;   
+            width: 49%;
+            text-align: center;
+            text-indent: 15%;
+            background-color: beige;
+        }
+    </style>
+</head>
+<body>
+    <h1>Div e Semântica HTML</h1>
+
+    <p>
+        <b>As tags do tipo div servem para dividir o site em blocos.</b><br>
+
+        Essa função é invocada a partir de uma tag 'div' que combinados com os modificadores ... servem para criar diviões no site.<br>
+
+        <h3>Exemplo</h3>
+
+        <div class="topo">
+
+            <h1>Topo</h1>
+            <p>Parte Superior</p>
+        
+        </div>
+
+
+        <div class="menu">
+
+            <h1>Menu</h1>
+            <p>A parte do menu</p>
+            <!--Pode ser complementado com links por exemplo <a href="index.html"> Link para a pagina principal </a> ISSO seria um link dentro da div-->
+
+        </div>
+
+        <div class="coluna1">
+            <h1>Coluna 01</h1>
+            <p>
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Cumque nam vel consequatur dolor ullam debitis nihil temporibus.
+                 Illum natus non, incidunt quia nam ullam ipsam in. Tempore non distinctio perspiciatis.</p>
+        </div>
+
+        <div class="coluna2">
+            <h1>Coluna 02</h1>
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+                Exercitationem id, maiores porro sunt necessitatibus magni excepturi ullam maxime officia natus? 
+                Ab, beatae. Accusamus, quam corporis esse voluptas ratione nulla quas?</p>
+        </div>
+        <br><br><br><br><br><br><br>
+
+
+        <h3>O HTML Semântico nada mais é que utilizar as Tags de maneira que faça algum sentido não utilizando apenas tags Div's genericas mais sim utilizando-se de tags com algum significado próprio com 'header' para blocos que estão na parte superior, 'nav' para menus de navegação e 'section' para dividir as partes em seções bem definidas </h3>
+
+    </p>
+
+    <hr>
+    <a href="index.html">Link de retorno</a>
+    
+</body>
+</html>

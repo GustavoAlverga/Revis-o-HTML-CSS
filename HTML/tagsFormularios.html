@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+</head>
+<body>
+        <h1>Formularios</h1>
+        <h2>Formularios em HTML são utilizados para interações com o usuário para requisição de dados</h2>
+
+        <p>
+            A tag utilizada para criar formularios é 'form' que combinada com os modificadores 'label' para batizar um campo de interação e o 'input' para gerar o campo de interação...<br>
+
+            <h3>Exemplo</h3>
+            <form>
+                <label for="Nome_Usuario" >Nome:</label><br>
+                <input required id="Nome_Usuario" type="text" placeholder="Digite seu nome">
+                <br><br>
+
+                <label for="Sobrenome_Usuario">Sobrenome:</label><br>
+                <input  id="Sobrenome_Usuario" type="text" placeholder="Digite seu sobrenome">
+
+            <h3>Os campos tem vários tipos de input dos dados dentre eles o type password</h3>
+            <b>Exemplo para Senha</b><br>
+
+                <label for="Campo_Senha">Senha:</label><br>
+                <input  id="Campo_Senha" type="password" placeholder="Digite sua senha">
+
+            <br><br>
+            <b>Exemplo para Email</b><br>
+
+                <label for="Campo_Email">Email:</label><br>
+                <input  id="Campo_Email" type="email" placeholder="Digite seu email">
+            
+            <br><br>
+            <b>Exemplo para o tipo Radio</b><br>
+
+                <input id="dog" type="radio" name="animal">
+                <label for="dog">Cachorro</label>
+
+                <input id="cat" type="radio" name="animal">
+                <label for="cat">Gato</label>
+
+                <input id="bird" type="radio" name="animal">
+                <label for="bird">Passaro</label>
+
+            <br><br>
+            <b>Exemplo para CheckBox</b><br>
+
+            <input id="CheckDog" type="checkbox" value="CheckCachorro">
+            <label for="CheckDog">Cachorrinho</label>
+
+            <input id="CheckCat" type="checkbox" value="CheckGato">
+            <label for="CheckCat">Gatinho</label>
+
+            <input id="CheckBird" type="checkbox" value="CheckPassaro">
+            <label for="CheckBird">Passarinho</label>
+
+            <br><br>
+            <b>Exemplo para Submit</b><br>
+
+                <input required type="submit" value="Enviar Formulário">
+
+            </form>
+            <br><br><br>
+            
+            <hr>
+            <h2>Novo Formulário</h2>
+            <form>
+                <b>Exemplo do tipo Selection</b><br>
+
+                <big>Escolha uma cor</big><br>
+                <select name="cores">
+                    <option disabled selected value="null">Escolha uma cor</option>
+                    <option value="amarelo">Amarelo</option>
+                    <option value="vermelho">Vermelho</option>
+                    <option value="azul">Azul</option>
+                    <option value="preto">Preto</option>
+                </select><br><br><br>
+
+
+                <b>Exemplo do tipo TextArea</b><br>
+
+                <textarea name="texto" placeholder="Digite seu texto aqui!"></textarea>
+            </form>
+
+            <h3>Existe uma maneira de criar botões para a interação entre o usuário e o sistema</h3>
+            <p>
+                Para essa função é utilizada a tag 'button'...
+                <br><br>
+                <b>Exemplo</b><br>
+
+                <button>Clique aqui!</button>
+            </p>
+
+            <h3>Existem outor tipos de entradas que não estão nesse arquivo</h3>
+
+
+
+        </p><br>
+
+        <a href="index.html">Link de retorno</a>
+</body>
+</html>

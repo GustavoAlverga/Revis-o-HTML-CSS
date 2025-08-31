@@ -1,0 +1,90 @@
+body{
+    background-color: rgba(25, 25, 112, 0.555);
+}
+
+.primeiroContiner{
+    background-color: beige;
+    height: 100px;
+    font-size: 20px;
+}
+
+.botaoComDiv{
+    background-color: aqua;
+    width: 200px;
+    font-size: 30px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+#border{
+    border: 1px solid aqua;
+    width: 230px;
+    font-size: 30px;
+    border-radius: 20px;
+    text-align: center;
+    background-color: aqua;
+}
+
+.backgroundComIMG1{
+    width: auto;
+    height: 100px;
+    background-image: url(../Img/pexels-Background.jpg);
+    border-radius: 40px;
+}
+
+.backgroundComIMG2{
+    width: auto;
+    height: 500px;
+    background-image: url(../Img/pexels-Background.jpg);
+    border-radius: 40px;
+    background-size:cover;
+}
+
+.backgroundComIMG3{
+    width: auto;
+    height: 700px;
+    background-image: url(../Img/pexels-Background.jpg);
+    border-radius: 40px;
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.botaoComDiv2{
+    width: 200px;
+    font-size: 30px;
+    border-radius: 20px;
+    text-align: center;
+    color: aliceblue; 
+    background-image: url(../Img/pexels-Background.jpg);
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#border2{
+    border: 1px;
+    width: 230px;
+    font-size: 30px;
+    border-radius: 20px;
+    text-align: center;
+    color: aliceblue;
+    background-image: url(../Img/pexels-Background.jpg);
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.linkRetorno{
+    border: 1px;
+    padding: 10px;
+    border-radius: 30px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+    background-image: url(../Img/pexels-Background.jpg);
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+

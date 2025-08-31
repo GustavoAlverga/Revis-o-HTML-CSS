@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seletores e classes</title>
+    <link rel="stylesheet" href="CSS_Style/cssSeletores.css"
+</head>
+<body>
+
+    <h1>Seletores e Classes</h1>
+    <h2>A criação de classes é feita a partir de HTML com a tag 'class'</h2>
+
+    <p>
+        Desta maneira a tag 'class' determina que todos os componentes que tem esse indentificador class com o mesmo nome não está em um mesmo conjunto. Desta maneira se um estilo CSS for aplicado a essa classe afetara todas os componentes que estão nesse conjunto.<br>
+    </p>
+
+    <h2>Classe</h2>
+    <p>
+        As classes são determinadas pelo HTML. Cada classe tem um nome, assim a maneira de invocar essa classe em CSS é utilizando um ponto antes do nome da classe. Exemplo classe de nome IFrameDog para chamar essa classe em CSS utilizamos .IFrameDog{} todas as regras que estão especificadas dentro das chaves vão ser aplicadas a todos os componentes que tenha a classe com nome IFrameDog.<br>
+    </p>
+    <p class="center">
+        Por exemplo esse texto está justificado ao centro utilizando a classe center e as regras CSS que estão no arquivo cssSeletores.css.<br>
+    </p>
+    <p class="textoMarrom">
+        Esse texto está com a classe textoMarrom.<br>
+    </p>
+    <p class="textoMarrom center">Esse Último texto está com as duas classes aplicadas classe textoMarrom e center</p>
+
+
+    <h2>Seletores</h2>
+
+    <h4>Os seletores são utilizados de maniera similiar as classes apenas trocando as classes por Id's. Sendo assim a forma de utilização é parecida para determinar um componente cria-se um id com um nome, o componente que tiver o id com esse nome vai ter esses modificadores. Sendo assim todas as regras definidas para esse componente no arquivo CSS serão aplicados a esse componente. A maneira de invocar um id no arquivo CSS é #NomeDoID</h4>
+
+    <h3><strong>OBS:</strong> Os indentificadores são únicos não podem ser aplicados a mais de um componente</h3>
+
+    <h4>Conteúdo para Exemplo</h4><br>
+
+    <b>Nome do ID textoBase</b>
+    <p id="textoBase">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Beatae nisi autem voluptates veniam earum ducimus, aliquid dolores nesciunt illum voluptatibus, quidem fugit doloribus, assumenda corporis culpa facere id a tenetur.
+        Odit explicabo maxime aliquid inventore autem ipsum quae a ipsam, quibusdam nulla sequi esse veritatis laborum cumque magnam nisi nostrum maiores dolore nemo, deserunt at enim? Delectus nihil saepe debitis.
+        Sunt molestiae quidem quod sed fugit numquam quo similique. Accusamus unde dignissimos vero non natus atque nulla reiciendis corrupti, rerum, error et harum fugiat temporibus nisi saepe distinctio illum iure.
+        Quas, quisquam consectetur? Et distinctio neque iure, ducimus consequatur hic esse obcaecati, praesentium incidunt iusto consequuntur sequi libero pariatur temporibus sed eius provident accusantium ea veniam corporis blanditiis facere! Dignissimos.
+        Saepe officia, qui maiores asperiores eaque consectetur in! Doloribus dignissimos explicabo in quo cumque accusantium maiores totam incidunt, voluptatum voluptatem ab quaerat voluptas nemo pariatur reiciendis ratione sunt nulla ipsum!
+
+    </p><br>
+
+    <h2><strong> OBS:</strong> Assim existem 3 formas de selecionar grupos de componentes separando eles por Classes e Id's ou invocando o nome da geral da classe por exemplo 'h1' assim todos os titulos h1 estarão com esses modificadores CSS</h2>
+
+    <h3>Para determinar um modificador universal para ser aplicado a todas as classes HTML usa-se o "*{}" assim tudo que estiver especificado dentro das chaves será aplicado a todas as classes e componentes do arquivo</h3>
+
+    <hr>
+    <a href="index.html">Link para a página Principal</a>
+    
+</body>
+</html>

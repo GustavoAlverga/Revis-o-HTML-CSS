@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+        font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body{
+        width: 100%;
+        height: 100vh;
+        background-color: black;
+        display: flex;
+    }
+
+    h1,h2,h3,h4,h5,h6,p{
+        color: white;
+    }   
+
+    .iframeLateral{
+        width: 20%;
+        display: flex;
+        justify-content: center;
+        background-color: black;
+    }
+
+    .rightSide{
+        width: 80%;
+        flex-direction: column;
+        padding: 3rem;
+        background-color:black ;
+    }
+
+    .primeiroTitulo{
+        margin-left: 25.5%;
+        margin-bottom: 3%;
+    }
+
+    .primeiroContainer{
+        width: 50%;
+        height: 10%;
+        background-color: #262626;
+        border-radius: 30px;
+        margin-left: 25%;
+        display: flex;
+        
+    }
+    .primeiroContainer_textImg{
+        display: flex;
+        width:50%;
+    }
+
+    .primeiroContainerText{
+        margin-left: 5%;
+        margin-top: auto;
+        margin-bottom: auto ;
+    }
+
+    .imgPerfil{
+        margin-left: 3%;
+        margin-top: auto;
+        margin-bottom: auto;
+        border-radius: 30px;
+    }
+
+    .button_Alterar_Foto {
+        margin-left: auto;
+        margin-right: 5%;
+        margin-top: auto;
+        margin-bottom: auto;
+        padding: 10px;
+        border-radius: 10px;
+        background-color: #0095F6;
+        font-size: 15px;
+        width: 100px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    a{
+        text-decoration: none;
+        color: white;
+    }
+
+    .segundoTitulo{
+        margin-left: 25.5%;
+        margin-top: 3%;
+    }
+
+    .segundoContainer{
+        width: 50%;
+        height: 5%;
+        background-color: #262626;
+        border-radius: 10px;
+        margin-left: 25%;
+        display: flex;
+    }
+
+    #siteInside{
+        font-size:15px;
+        margin-left: 3%;
+        margin-top: auto;
+        margin-bottom: auto;
+        width: 50px;
+        color: gray;
+    }
+
+    #footSegundoContainer{
+        margin-left: 26%;
+        margin-right: 25%;
+        margin-top: 5px;
+    }
+
+    .terceiroTitulo{
+        margin-left: 25.5%;
+        margin-top: 3%;
+    }
+
+    .iframeCentral{
+        margin-left: 25%;
+        width: 50%;
+        height: 5%;
+        border: 1px solid rgb(95, 95, 95);
+        padding: 30px;
+        border-radius: 20px;
+        box-sizing: border-box;
+        overflow: hidden;
+
+    }
+
+    .iframeCentro{
+        width: 708px;
+        height: 70px;
+        margin-left: -3%;
+        margin-top: -5%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+       border: none;
+    }
+
+    .quartoTitulo{
+        margin-left: 25.5%;
+        margin-top: 3%;
+    }
+
+    .selectorContainer{
+        margin-left: 25%;
+        width: 50%;
+        height: 5%;
+        border-radius: 15px;
+        background-color: black;
+        border: 1px solid gray;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .selectorContainer select{
+        width: 100%;
+        box-sizing: border-box;
+        padding: 6px;
+        border-radius: 10px;
+        border: none;
+        background-color: black;
+        color: white;
+        font-size: 17px;
+    }
+
+    #footQuartoContainer{
+        margin-left: 26%;
+        margin-right: 25%;
+        margin-top: 5px;
+    }
+
+    .quintoTitulo{
+        margin-left: 25.5%;
+        margin-top: 3%;
+    }
+
+    .terceiroContainer{
+        margin-left: 25%;
+        width: 50%;
+        height: 10%;
+        border: 1px solid gray;
+        border-radius: 20px;
+        box-sizing: border-box;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .terceiroContainerText{
+        margin-left: 2%;
+        width: 85%;
+    
+    }
+
+    .finalButton_Enviar{
+        margin-left: 55%;
+        margin-top: 2%;
+        padding: 15px;
+        border-radius: 10px;
+        width: 300px;
+        background-color: #0095F6;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .finalButton_Enviar button{
+        background-color: #0095F6;
+        border: none;
+        color: white;
+    }
+
+    
+  </style>
+  <title>Document</title>
+</head>
+<body>
+
+    <div class="iframeLateral">
+        <iframe style="border: none;" src="IframeLateral.html"> Esse é o Frame lateral</iframe>
+    </div>
+    
+
+    <div class="rightSide">
+        <div class="primeiroTitulo">
+            <h2>Editar Perfil</h2>
+        </div>
+
+        <div class="primeiroContainer">
+
+            <div class="primeiroContainer_textImg">
+                <img src="C:\Users\Gustavo\OneDrive\Imagens\-5010456844505820171_109.jpg" width="50px" height="50px" class="imgPerfil">
+
+                <div class="primeiroContainerText">
+                    <div>
+                        <h2>User_Name</h2>
+                    </div>
+                    <div>
+                        <h4 style="color: rgb(97, 97, 97);">Real_User_Name</h4>
+                    </div>
+                </div>  
+            </div>
+        
+            <div class="button_Alterar_Foto">
+                <a href="#">Alterar Foto</a>
+            </div>
+        </div>
+
+        <div class="segundoTitulo">
+            <h3>Site</h3>
+        </div>
+
+        <div class="segundoContainer">
+            <h3 id="siteInside">Site</h3>
+        </div>
+        <p id="footSegundoContainer">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Minus veritatis qui porro unde, est iste voluptas delectus quos quas id quae? Sunt eos illum beatae illo. Distinctio illo ratione ab.</p>
+        
+
+            <div class="terceiroTitulo">
+                <h3>Bio</h3>
+            </div>
+
+            <div class="iframeCentral">
+                <iframe src="./iframeCentral.html" class="iframeCentro">Segundo Iframe</iframe>
+            </div>
+
+            <div class="quartoTitulo">
+                <h3>Genero</h3>
+            </div>
+
+            <div class="selectorContainer">
+                <select name="genero">
+                    <option selected disabled value="null">Escolha seu genero</option>
+                    <option value="masculino">Masculino</option>
+                    <option value="feminino">Feminino</option>
+                </select>
+            </div>
+
+            <p id="footQuartoContainer">Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis modi error id, impedit provident.</p>
+
+            <div class="quintoTitulo">
+                <h3>Mostrar sugestoes de contas em perfis</h3>
+            </div>
+
+            <div class="terceiroContainer">
+                <div class="terceiroContainerText">
+                    <h4 style="font-size: 20px;">Mostrar sugestoes de contas em perfis</h4>
+                    <p style="font-size: 12px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione vero labore odio officia ullam exercitationem ad expedita magni beatae facere quam dolorum amet aspernatur, obcaecati explicabo minus iste aliquid nulla?</p>
+                </div>
+
+                <h2>Button check Box</h2>
+            </div>
+
+            
+
+            <div class="finalButton_Enviar">
+                <a href="">Enviar</a>
+            </div>      
+    </div>
+
+</body>
+</html>
